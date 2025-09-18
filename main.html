@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Visit Nepal 2025</title>
+  <link rel="stylesheet" href="main.css">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    /* Hero CSS */
+    .hero {
+      background: url('flag.png') no-repeat center center;
+      background-size: cover;
+      height: 80vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      color: #fff;
+      position: relative;
+    }
+    .hero::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: rgba(0,0,0,0.4);
+      z-index: 1;
+    }
+    .hero-content {
+      position: relative;
+      z-index: 2;
+    }
+    .hero h1 { font-size: 3rem; margin-bottom: 15px; }
+    .hero p { font-size: 1.2rem; margin-bottom: 20px; }
+    .hero .btn {
+      padding: 12px 25px;
+      background: #e63946;
+      color: #fff;
+      border: none;
+      border-radius: 6px;
+      font-weight: 600;
+      text-decoration: none;
+      cursor: pointer;
+    }
+    .hero .btn:hover { background: #c72c3a; }
+
+    /* Navbar CSS */
+    nav {
+      background: #1d3557;
+      padding: 15px 20px;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+    nav .nav-inner {
+      max-width: 1100px;
+      margin: auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .brand { color: #fff; font-weight: 700; text-decoration: none; }
+    .nav-links a {
+      color: #fff;
+      margin-left: 20px;
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .nav-links a:hover { color: #e63946; }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar at the top -->
+  <nav>
+    <div class="nav-inner">
+      <a href="#" class="brand">Visit Nepal</a>
+      <div class="nav-links">
+        <a href="siindada.html">About</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="#destinations">Destinations</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <header class="hero">
+    <div class="hero-content">
+      <h1>Discover Nepal</h1>
+      <p>Adventure • Culture • Nature</p>
+      <a href="main2.html" id="exploreBtn" class="btn">Start Exploring</a>
+
+    </div>
+  </header>
+
+  <!-- About Section -->
+  <section id="about">
+    <h2>About Nepal</h2>
+    <p>
+      Nestled in the Himalayas, Nepal is a land of breathtaking mountains, ancient temples, and vibrant culture.
+      From the bustling streets of Kathmandu to the serene trails of Everest, Nepal offers an unforgettable journey.
+    </p>
+  </section>
+
+  <!-- Destinations Section -->
+  <section id="destinations">
+    <h2>Popular Destinations</h2>
+    <div class="destinations">
+      <div class="card">
+        <img src="base.png" alt="Everest Base Camp">
+        <h3>Everest Base Camp</h3>
+        <p>One of the most iconic treks in the world, offering stunning mountain views and adventure.</p>
+      </div>
+      <div class="card">
+        <img src="lumbini.png" alt="Lumbini">
+        <h3>Lumbini</h3>
+        <p>The birthplace of Lord Buddha, a UNESCO World Heritage site with spiritual significance.</p>
+      </div>
+      <div class="card">
+        <img src="bakatapur.png" alt="Bhaktapur">
+        <h3>Bhaktapur</h3>
+        <p>A medieval city famous for temples, art, and traditional architecture.</p>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- Back Button -->
+  <div class="pager">
+    <button class="btn" id="backBtn">Back</button>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Visit Nepal. All Rights Reserved.</p>
+  </footer>
+
+  <!-- JS inside HTML -->
+  <script>
+    // Back button
+    document.getElementById("backBtn").addEventListener("click", function() {
+      if (document.referrer !== "") {
+        window.history.back();
+      } else {
+        window.location.href = "index.html";
+      }
+    });
+
+    // Smooth scroll to Destinations
+    document.getElementById("exploreBtn").addEventListener("click", function() {
+      document.getElementById("destinations").scrollIntoView({ behavior: "smooth" });
+    });
+  </script>
+
+</body>
+</html>

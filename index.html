@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sirindada</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      background: url("sirubari.png") no-repeat center center fixed;
+      background-size: cover;
+      font-family: Arial, sans-serif;
+      color: white;
+      overflow: hidden; /* so falling text won't scroll */
+    }
+    h1 {
+      font-size: 42px;
+      font-weight: bold;
+      margin-bottom: 40px;
+      text-shadow: 2px 2px 8px rgba(0,0,0,0.8);
+      position: relative;
+      animation: fall 2s ease-in-out forwards;
+    }
+    @keyframes fall {
+      0% {
+        top: -200px; /* starts from above */
+        opacity: 0;
+      }
+      60% {
+        top: 40px;
+        opacity: 1;
+      }
+      80% {
+        top: -10px;
+      }
+      100% {
+        top: 0;
+      }
+    }
+    button {
+      padding: 14px 35px;
+      font-size: 22px;
+      font-weight: bold;
+      border: none;
+      border-radius: 12px;
+      background-color: rgba(76, 175, 80, 0.9);
+      color: white;
+      cursor: pointer;
+      transition: 0.3s ease;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.4);
+    }
+    button:hover {
+      background-color: rgba(69, 160, 73, 0.95);
+      transform: scale(1.08);
+    }
+  </style>
+</head>
+<body>
+  
+  <h1>✨ HELLO EVERYONE, LET'S START WITH ME ✨</h1>
+
+  <!-- Button in the center -->
+  <button onclick="window.location.href='main.html'">Let's Begin</button>
+
+</body>
+</html>

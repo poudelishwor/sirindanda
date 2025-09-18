@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sirindada</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <!-- External CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="nav">
+    <div class="nav-inner">
+      <a href="siindada.html" class="brand">Sirindada</a>
+      <div class="nav-links">
+        <a href="main.html">Home</a>
+        
+        <a href="siindada.html">About</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <div class="container">
+      <div class="heading">
+        <h1>Discover Beautiful Places</h1>
+      </div>
+
+      <section id="gallery" class="grid">
+
+        <article class="card">
+          <img src="photo1.png" alt="Photo 1">
+          <div class="overlay">
+            <a class="showme" href="sunrise.html">SHOW ME</a>
+          </div>
+          <div class="label">Sirubari — Sunrise</div>
+        </article>
+
+        <article class="card">
+          <img src="photo2.png" alt="Photo 2">
+          <div class="overlay">
+            <a class="showme" href="temple.html">SHOW ME</a>
+          </div>
+          <div class="label">Green Terraces</div>
+        </article>
+
+        <article class="card">
+          <img src="photo3.png" alt="Photo 3">
+          <div class="overlay"><a class="showme" href="photo3.html">SHOW ME</a></div>
+          <div class="label">Village Trail</div>
+        </article>
+
+        <article class="card">
+          <img src="photo4.png" alt="Photo 4">
+          <div class="overlay"><a class="showme" href="photo4.html">SHOW ME</a></div>
+          <div class="label">Traditional House</div>
+        </article>
+
+        <article class="card">
+          <img src="photo5.png" alt="Photo 5">
+          <div class="overlay"><a class="showme" href="photo5.html">SHOW ME</a></div>
+          <div class="label">Cultural Moment</div>
+        </article>
+
+        <article class="card">
+          <img src="photo6.png" alt="Photo 6">
+          <div class="overlay"><a class="showme" href="photo6.html">SHOW ME</a></div>
+          <div class="label">Hills & Clouds</div>
+        </article>
+
+        <article class="card">
+          <img src="photo7.png" alt="Photo 7">
+          <div class="overlay"><a class="showme" href="photo7.html">SHOW ME</a></div>
+          <div class="label">River View</div>
+        </article>
+
+        <article class="card">
+          <img src="photo8.png" alt="Photo 8">
+          <div class="overlay"><a class="showme" href="photo8.html">SHOW ME</a></div>
+          <div class="label">Night Lights</div>
+        </article>
+      </section>
+
+      <div class="pager">
+        <button class="btn" onclick="goBack()">Back</button>
+      </div>
+    </div>
+  </main>
+
+  <!-- Inline JavaScript -->
+  <script>
+    function goBack() {
+      if (document.referrer !== "") {
+        window.history.back();
+      } else {
+        window.location.href = "main.html";
+      }
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,77 @@
+  <!-- About -->
+  <section id="about" class="about">
+    <h2>About Nepal</h2>
+    <p>
+      Nestled in the Himalayas, Nepal is a land of breathtaking mountains, ancient temples, and vibrant culture.
+      From the bustling streets of Kathmandu to the serene trails of Everest, Nepal offers an unforgettable journey.
+    </p>
+  </section>
+
+  <!-- Gallery -->
+  <section id="gallery">
+    <h2>Photo Gallery</h2>
+    <div class="gallery">
+      <img src="everest.jpg" alt="Mount Everest">
+      <img src="temple.jpg" alt="Temple in Kathmandu">
+      <img src="pokhara-lake.jpg" alt="Pokhara Lake">
+      <img src="mustang.jpg" alt="Mustang">
+      <img src="culture.jpg" alt="Nepali Culture">
+      <img src="chitwan.jpg" alt="Chitwan National Park">
+    </div>
+  </section>
+
+  <!-- Destinations -->
+  <section id="destinations">
+    <h2>Popular Destinations</h2>
+    <div class="destinations">
+      <div class="card">
+        <img src="everest-basecamp.jpg" alt="Everest Base Camp">
+        <h3>Everest Base Camp</h3>
+        <p>One of the most iconic treks in the world, offering stunning mountain views and adventure.</p>
+      </div>
+      <div class="card">
+        <img src="lumbini.jpg" alt="Lumbini">
+        <h3>Lumbini</h3>
+        <p>The birthplace of Lord Buddha, a UNESCO World Heritage site with spiritual significance.</p>
+      </div>
+      <div class="card">
+        <img src="bhaktapur.jpg" alt="Bhaktapur">
+        <h3>Bhaktapur</h3>
+        <p>A medieval city famous for temples, art, and traditional architecture.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="contact">
+    <h2>Contact Us</h2>
+    <form>
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea rows="5" placeholder="Your Message"></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <!-- Back Button -->
+  <div class="pager">
+    <button class="btn" id="backBtn">Back</button>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Visit Nepal. All Rights Reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+  // Back button functionality
+document.getElementById("backBtn").addEventListener("click", function() {
+  if (document.referrer !== "") {
+    window.history.back();
+  } else {
+    window.location.href = "index.html";
+  }
+});
+
+</body>
+</html>
